@@ -1,0 +1,10 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://b5pjxha85irdn"]
+
+[ext_resource type="Script" uid="uid://chns7ragxwfl6" path="res://scripts/utilities/CharacterData.cs" id="1_b40ed"]
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("1_b40ed")
+_health = 100
+_maxHealth = 100
+_damage = 10

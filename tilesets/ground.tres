@@ -1,0 +1,18 @@
+[gd_resource type="TileSet" load_steps=3 format=3 uid="uid://bfc7sp6pesnqi"]
+
+[ext_resource type="Texture2D" uid="uid://lf3e8ytu5mu3" path="res://assets/Tilesets/Grass/Path.png" id="1_kye4i"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ekwrt"]
+texture = ExtResource("1_kye4i")
+0:0/0 = 0
+0:0/0/probability = 0.04
+1:0/0 = 0
+1:0/0/probability = 0.04
+2:0/0 = 0
+2:0/0/probability = 0.04
+3:0/0 = 0
+3:0/0/probability = 0.88
+
+[resource]
+sources/2 = SubResource("TileSetAtlasSource_ekwrt")
+tile_proxies/coords_level = [[0, Vector2i(0, 0)], [2, Vector2i(0, 0)], [0, Vector2i(1, 0)], [2, Vector2i(1, 0)], [0, Vector2i(2, 0)], [2, Vector2i(2, 0)], [1, Vector2i(0, 0)], [2, Vector2i(3, 0)]]
